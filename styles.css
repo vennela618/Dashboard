@@ -1,0 +1,57 @@
+/* Main Background */
+.stApp {
+    background-color: #ffffff;
+}
+
+/* Titles */
+h1,
+h2,
+h3 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #262730;
+}
+
+/* KPI Card Style */
+div.kpi-card {
+    background-color: #eef4fc;
+    /* Light blue background */
+    border-left: 5px solid #2b5cdd;
+    /* Dark blue accent bar */
+    padding: 15px;
+    border-radius: 5px;
+    /* Rounded right corners mainly */
+    margin-bottom: 10px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+div.kpi-card h3 {
+    margin: 0;
+    padding: 0;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #262730;
+}
+
+div.kpi-card p {
+    margin: 5px 0 0 0;
+    font-size: 0.9rem;
+    color: #555;
+    font-weight: 500;
+}
+
+div.kpi-card .subtext {
+    font-size: 0.75rem;
+    color: #888;
+    margin-top: 2px;
+}
+
+/* Sidebar Customization (Best effort in Streamlit) */
+[data-testid="stSidebar"] {
+    background-color: #eef4fc;
+    border-right: 1px solid #d0d7e6;
+}
+
+/* Adjust margins for charts */
+.js-plotly-plot {
+    margin-top: 20px;
+}
